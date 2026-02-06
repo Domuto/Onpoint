@@ -1,0 +1,7 @@
+[build]
+  publish = "."
+[form]
+  name = "contact"
+  netlify = true
+  [[form.emails]]
+    to = "david@onpointroofing.net"
